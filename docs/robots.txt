@@ -1,0 +1,21 @@
+# robots.txt para CIP Consultoría & Ingeniería
+# https://www.ingenieriacip.com.ar/robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.ingenieriacip.com.ar/sitemap.xml
+
+# Deshabilitar crawling de archivos específicos (si es necesario)
+Disallow: /assets/docs/
+Disallow: /*.pdf$
+
+# Permitir todos los recursos estáticos
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+
+# Crawl-delay (opcional, para ser amigable con los servidores)
+Crawl-delay: 1
+
